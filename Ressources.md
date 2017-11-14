@@ -1,6 +1,5 @@
-The Best pour débuter :+1: 
 
-CodeCademy : https://www.codecademy.com/fr/tracks/ruby
+CodeCademy (The Best pour débuter :+1:) : https://www.codecademy.com/fr/tracks/ruby
 
 Zeste de savoir (un peu ancien mais détaillé) : https://zestedesavoir.com/tutoriels/634/une-introduction-a-ruby/
 
