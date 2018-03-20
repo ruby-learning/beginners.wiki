@@ -7,6 +7,8 @@ Esthétique et très sympa (mais en anglais) : http://tryruby.org/levels/1/chall
 
 La doc officielle : https://www.ruby-lang.org/fr/documentation/quickstart/
 
+CodeWars ( avancé ! ) : https://www.codewars.com/?language=ruby
+
 
 
 
